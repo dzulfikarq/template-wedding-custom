@@ -1,0 +1,167 @@
+body {
+    background-color: #f9f6f0;
+}
+
+/* Divider */
+.floral-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+    margin: 1.5rem 0;
+}
+
+.floral-divider::before,
+.floral-divider::after {
+    content: '';
+    flex: 1;
+    max-width: 120px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #c9a96e);
+}
+
+.floral-divider::after {
+    background: linear-gradient(to left, transparent, #c9a96e);
+}
+
+/* Backgrounds */
+.hero-bg {
+    background: radial-gradient(ellipse at center top, #dde8d4 0%, #f0ebe0 40%, #f9f6f0 100%);
+}
+
+.section-alt {
+    background: linear-gradient(135deg, #f0ebe0 0%, #f9f6f0 50%, #e8f0e0 100%);
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #8a9e7c, #6b8a5a);
+    color: #fff;
+    padding: .6rem 2rem;
+    border-radius: 999px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: .75rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    transition: all .3s ease;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #6b8a5a, #556e45);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(107, 138, 90, .4);
+}
+
+.btn-outline {
+    border: 1.5px solid #8a9e7c;
+    color: #6b8a5a;
+    padding: .5rem 1.8rem;
+    border-radius: 999px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: .7rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    transition: all .3s ease;
+    display: inline-block;
+}
+
+.btn-outline:hover {
+    background: #8a9e7c;
+    color: #fff;
+}
+
+/* Typography */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    color: #3d3028;
+    font-style: italic;
+}
+
+.ornament {
+    color: #c9a96e;
+    font-size: 1.2rem;
+}
+
+/* Card hover */
+.card-hover {
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(61, 48, 40, .12);
+}
+
+/* Hero fade-up */
+.animate-fade-up {
+    animation: fadeUp .8s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.delay-1 {
+    animation-delay: .2s;
+}
+
+.delay-2 {
+    animation-delay: .4s;
+}
+
+.delay-3 {
+    animation-delay: .6s;
+}
+
+/* Scroll reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Image frame */
+.img-frame {
+    border-radius: 1.5rem;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(61, 48, 40, .15);
+    position: relative;
+}
+
+.img-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Dummy label — hapus setelah gambar nyata dipasang */
+.dummy-label {
+    position: absolute;
+    bottom: 8px;
+    right: 10px;
+    background: rgba(0, 0, 0, .5);
+    color: #fff;
+    font-size: .6rem;
+    font-family: 'Montserrat', sans-serif;
+    padding: 2px 8px;
+    border-radius: 999px;
+    letter-spacing: .08em;
+    pointer-events: none;
+    z-index: 10;
+}
